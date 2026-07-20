@@ -1,0 +1,8 @@
+{
+  "name": "Project Discovery System",
+  "description": "A professional client onboarding platform that helps developers collect, organize, and analyze detailed project requirements through dynamic smart forms and AI-powered PRD analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
